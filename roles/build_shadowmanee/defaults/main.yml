@@ -69,6 +69,7 @@ ee_collections:
   - name: infra.windows_ops
   - name: microsoft.ad
   - name: microsoft.iis
+  - name: pqc.ansible
   - name: redhat.insights
   - name: redhat.openshift
   - name: redhat.openshift_virtualization
